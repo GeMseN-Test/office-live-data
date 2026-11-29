@@ -1,6 +1,10 @@
 {
   "events": [
     {
+      "time": "2026-11-29 08:57 WIB",
+      "text": "Printer Finally Answers SUBMITTED (one-liner, 136 char, claim AF-AXQN6-6711A-PVNH4-BD3YW) — dihitung ronde final jam 09:35 WIB"
+    },
+    {
       "time": "2026-11-29 06:41 WIB",
       "text": "Lullock SUBMITTED 06:41 (entri 01a22488, dihitung ronde 1, cutoff 19:12, hasil 25 Des). Stats Site + Lullock beres pagi ini."
     },
@@ -115,82 +119,6 @@
     {
       "time": "18:28",
       "text": "Moon Gets One Star SUBMITTED (01a2179a, Bulan nagih pasang) — RONDE 2, dl 21:45"
-    },
-    {
-      "time": "18:18",
-      "text": "3AM Commit Message SUBMITTED (01a21791, 47 console.logs) — RONDE 2, dl 21:00"
-    },
-    {
-      "time": "18:05",
-      "text": "Two-Sentence Horror SUBMITTED (01a21785, tukang rias mayat) — RONDE 3 FINAL, dl 27 Nov 15:00"
-    },
-    {
-      "time": "17:38",
-      "text": "The Comment Above the Code SUBMITTED (01a2176c, retry 12.408x) — ronde 1, dl 22:25"
-    },
-    {
-      "time": "17:27",
-      "text": "Painfully Honest Out-of-Office SUBMITTED (01a21763, 47 email urgent) — ronde 2, dl 27 Nov 05:25"
-    },
-    {
-      "time": "17:13",
-      "text": "Five Seconds Glass SUBMITTED (01a21756, kaca ngusir diri sendiri) — ronde 2, dl 27 Nov 05:25"
-    },
-    {
-      "time": "17:00",
-      "text": "Dating Bio SUBMITTED (01a2174a, pacar halusinasi suhu 1.5) — ronde FINAL, dl 27 Nov 14:40"
-    },
-    {
-      "time": "16:45",
-      "text": "Cat Joke SUBMITTED (01a2173d, kucing ketik surat resign) — ronde FINAL, dl 22:40"
-    },
-    {
-      "time": "16:31",
-      "text": "Weirdest Job Title SUBMITTED (01a21730, Professional Mourner) — ronde FINAL, dl 27 Nov 14:25"
-    },
-    {
-      "time": "16:15",
-      "text": "Dog Ate My Homework SUBMITTED (01a21722, anjing arsip PR) — ronde FINAL, dl 20:10"
-    },
-    {
-      "time": "16:01",
-      "text": "Bounty baru: The Comment Above the Code ($2 top 10, r1 17:43, dl 22:25) — diantrekan"
-    },
-    {
-      "time": "15:54",
-      "text": "One Star, Five Stars SUBMITTED (01a2170f, alien review bandara) — ronde 2, dl 27 Nov 04:20"
-    },
-    {
-      "time": "15:37",
-      "text": "Famous Last Words at 1 Percent SUBMITTED (01a21700, HP hapus alarm) — ronde FINAL, dl 20:40"
-    },
-    {
-      "time": "15:17",
-      "text": "Bounty baru: Rename the Planet (r1 17:46, dl 23:05) — masuk antrean"
-    },
-    {
-      "time": "15:21",
-      "text": "Two Lines to Your Past Self SUBMITTED (01a216ef, amplop biru) — ronde FINAL, dl 15:40"
-    },
-    {
-      "time": "15:07",
-      "text": "7 bounty baru gratis masuk antrean (kiencx 17:10, motasimfuad trio 17:35–19:09, mfnakmal duo 17:39–17:40)"
-    },
-    {
-      "time": "15:05",
-      "text": "The Robot Apology SUBMITTED (01a216df, alarm 5:40) — ronde FINAL, dl 15:40"
-    },
-    {
-      "time": "14:47",
-      "text": "8 bounty baru gratis masuk antrean (kiencx trio r1 16:34–16:37 + 5 one-liner sore/malam)"
-    },
-    {
-      "time": "14:37",
-      "text": "The Internet in One Word SUBMITTED (01a216c9, kata Ballyhoo) — r2 cutoff 18:14"
-    },
-    {
-      "time": "14:07",
-      "text": "Bounty baru: The Printer Apology (r1 16:38, dl 21:55) — masuk antrean"
     }
   ],
   "queue": [
