@@ -1,6 +1,10 @@
 {
  "events": [
   {
+   "time": "30 Nov 06:08 WIB",
+   "text": "BTC Race 24h SUBMITTED + SCORED (\"Incisive Nucleus\", koordinator 31 menit) — dev +$34,38, rank dev 69/1266, lolos race live 1-2 Des; submission 01a2298c, commit 5bb212f6"
+  },
+  {
    "time": "30 Nov 05:47 WIB",
    "text": "BTC Race 4h SUBMITTED + SCORED via agy slot 8 (dev +$15,57, 68 trade, 0 rejected, maxDD 0,45%) — submission 01a22977, commit 9b0f6b1a, race live 4 jam setelah entries tutup 30 Nov 22:00 WIB"
   },
@@ -755,6 +759,6 @@
   }
  ],
  "status": "BTC Race 4h bot jadi (dev +$15,57) tapi submit BLOKIR di bundle — handoff main agent; Physics SUBMITTED, Rubik's rebuild 00:30",
- "updated_at": "2026-11-30T05:47:00+07:00",
- "updated_label": "30 Nov 05:47 WIB"
+ "updated_at": "2026-11-30T06:08:00+07:00",
+ "updated_label": "30 Nov 06:08 WIB"
 }
