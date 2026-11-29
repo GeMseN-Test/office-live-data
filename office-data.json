@@ -1,6 +1,10 @@
 {
   "events": [
     {
+      "time": "2026-11-29 10:30 WIB",
+      "text": "PNG Squeeze v3 SUBMITTED (practice 710.042, claim AF-7F27R-5TPSG-DAB7B-72GTA) — grading antre, hasil 20 Des"
+    },
+    {
       "time": "2026-11-29 09:27 WIB",
       "text": "Boost X daily SUBMITTED (4 quote Inggris @xroot80, claim AF-J58WX-JYMVB-M3Y42-KB2F5) — skor dari engagement, deadline 13:00 WIB"
     },
@@ -115,10 +119,6 @@
     {
       "time": "16:52",
       "text": "Funniest Autocorrect Fail SUBMITTED (01a21c69, math→meth 140 chars) — R3 FINAL, dl 28 Nov 00:15"
-    },
-    {
-      "time": "19:18",
-      "text": "Diff Speed SUBMITTED (01a21c4c, exact Myers ~150ms/case) — dl 29 Nov 13:07, target top 10"
     }
   ],
   "queue": [
