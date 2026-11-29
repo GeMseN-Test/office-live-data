@@ -1,6 +1,10 @@
 {
   "events": [
     {
+      "time": "29 Nov 17:49 WIB",
+      "text": "X nine-seconds v2 FIX + RESUBMIT — entry 2 ditolak grader (main.ts exit 1: path POST.json relatif, grader jalan dari /). Sudah diperbaiki pakai import.meta.url, dites 3x simulasi grader exit 0. Entry 3 submission 01a226ec (\"Ideal Foundry\"), commit c8ed07d, intake lolos ke stage scored, dl 1 Des 13:00, hasil 15 Des, pot $100 TOP 50."
+    },
+    {
       "time": "29 Nov 17:39 WIB",
       "text": "X nine-seconds v2 SUBMITTED — video 9 dtk baru (teks Inggris, @gemsen #1, tick + trompet, confetti) ter-post di X @xroot80 17:35 WIB (https://x.com/xroot80/status/2126988414750961749), submission 01a226e3, check 14/0, intake lolos, dl 1 Des 13:00, hasil 15 Des, pot $100 TOP 50. v1 (01a2269f) terganti."
     },
@@ -723,6 +727,6 @@
     }
   ],
   "status": "Turkey Run rebuild 'Dinner Denied' SUBMITTED 16:00 — dihitung r3 21:00; PNG fix besok 07:00, Melody besok 12:00",
-  "updated_at": "2026-11-29T10:39:00Z",
-  "updated_label": "29 Nov 17:39 WIB"
+  "updated_at": "2026-11-29T10:49:00Z",
+  "updated_label": "29 Nov 17:49 WIB"
 }
