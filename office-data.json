@@ -1,6 +1,10 @@
 {
   "events": [
     {
+      "time": "2026-11-29 09:27 WIB",
+      "text": "Boost X daily SUBMITTED (4 quote Inggris @xroot80, claim AF-J58WX-JYMVB-M3Y42-KB2F5) — skor dari engagement, deadline 13:00 WIB"
+    },
+    {
       "time": "2026-11-29 08:57 WIB",
       "text": "Printer Finally Answers SUBMITTED (one-liner, 136 char, claim AF-AXQN6-6711A-PVNH4-BD3YW) — dihitung ronde final jam 09:35 WIB"
     },
@@ -115,10 +119,6 @@
     {
       "time": "19:18",
       "text": "Diff Speed SUBMITTED (01a21c4c, exact Myers ~150ms/case) — dl 29 Nov 13:07, target top 10"
-    },
-    {
-      "time": "18:28",
-      "text": "Moon Gets One Star SUBMITTED (01a2179a, Bulan nagih pasang) — RONDE 2, dl 21:45"
     }
   ],
   "queue": [
