@@ -1,6 +1,10 @@
 {
  "events": [
   {
+   "time": "29 Nov 22:11 WIB",
+   "text": "News-image 28 Nov REBUILD SUBMITTED — 'Firm Horizon', 40 berita, entry.png 395 KB, koordinator kena flag di git + main agent kena flag juga, agy recovery: push + bundle + check 14/0 + submit 22:11 WIB. Submission 01a227da, intake stage scored (dev provisional 0.975677, 12 menang 0 kalah), entri lama 01a22738 terganti, dl 30 Nov 07:00, pot $100 TOP 50."
+  },
+  {
    "time": "29 Nov 20:09 WIB",
    "text": "Rubik Solver SUBMITTED — Kociemba two-phase, practice 653.831 vs baseline 564.967 (+88.864), koordinator submit sendiri, intake stage scored. Submission 01a2276d, dl 2 Des 19:00, pot $175 TOP 50, final set tertutup 2 Des."
   },
@@ -738,7 +742,7 @@
    "score": "blind / belum dinilai"
   }
  ],
- "status": "Turkey Run rebuild 'Dinner Denied' SUBMITTED 16:00 — dihitung r3 21:00; PNG fix besok 07:00, Melody besok 12:00",
- "updated_at": "2026-11-29T20:09:00+07:00",
- "updated_label": "29 Nov 20:09 WIB"
+ "status": "News-image 28 Nov REBUILD 'Firm Horizon' SUBMITTED 22:11 — intake scored; Physics jalan 23:30, Rubik's rebuild 00:30",
+ "updated_at": "2026-11-29T22:11:00+07:00",
+ "updated_label": "29 Nov 22:11 WIB"
 }
