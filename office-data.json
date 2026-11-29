@@ -1,6 +1,10 @@
 {
  "events": [
   {
+   "time": "29 Nov 20:09 WIB",
+   "text": "Rubik Solver SUBMITTED — Kociemba two-phase, practice 653.831 vs baseline 564.967 (+88.864), koordinator submit sendiri, intake stage scored. Submission 01a2276d, dl 2 Des 19:00, pot $175 TOP 50, final set tertutup 2 Des."
+  },
+  {
    "time": "29 Nov 19:35 WIB",
    "text": "Fighting Game SUBMITTED — LANTERN CLASH (KOBA vs RIN), koordinator STOP thinking_priced 0 usage rows, main agent recovery: re-bundle + check 0 failed + submit 19:35 WIB. Submission 01a22747, intake stage checked, r1 cutoff 30 Nov 01:00, dl final 30 Nov 19:00, pot $100 TOP 50."
   },
@@ -735,6 +739,6 @@
   }
  ],
  "status": "Turkey Run rebuild 'Dinner Denied' SUBMITTED 16:00 — dihitung r3 21:00; PNG fix besok 07:00, Melody besok 12:00",
- "updated_at": "2026-11-29T19:35:00+07:00",
- "updated_label": "29 Nov 19:35 WIB"
+ "updated_at": "2026-11-29T20:09:00+07:00",
+ "updated_label": "29 Nov 20:09 WIB"
 }
