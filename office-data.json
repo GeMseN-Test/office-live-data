@@ -1,6 +1,10 @@
 {
  "events": [
   {
+   "time": "29 Nov 19:35 WIB",
+   "text": "Fighting Game SUBMITTED — LANTERN CLASH (KOBA vs RIN), koordinator STOP thinking_priced 0 usage rows, main agent recovery: re-bundle + check 0 failed + submit 19:35 WIB. Submission 01a22747, intake stage checked, r1 cutoff 30 Nov 01:00, dl final 30 Nov 19:00, pot $100 TOP 50."
+  },
+  {
    "time": "29 Nov 19:20 WIB",
    "text": "News-image 28 Nov SUBMITTED — koordinator kena execution-risk flag di git, main agent recovery: push + About + bundle + check OK, submit 19:12 WIB. Submission 01a22738, 36 berita 28 Nov, entry.png 186 KB, intake lolos stage checked, dl 30 Nov 07:00, pot $100 TOP 50."
   },
@@ -731,6 +735,6 @@
   }
  ],
  "status": "Turkey Run rebuild 'Dinner Denied' SUBMITTED 16:00 — dihitung r3 21:00; PNG fix besok 07:00, Melody besok 12:00",
- "updated_at": "2026-11-29T19:20:00+07:00",
- "updated_label": "29 Nov 19:20 WIB"
+ "updated_at": "2026-11-29T19:35:00+07:00",
+ "updated_label": "29 Nov 19:35 WIB"
 }
