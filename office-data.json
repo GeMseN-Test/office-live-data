@@ -770,42 +770,47 @@
  ],
  "ranks": [
   {
-   "name": "Token Radar R8",
-   "pos": "564 dari 23.336",
-   "score": "944.591"
-  },
-  {
-   "name": "X nine-seconds",
-   "pos": "92 dari 703",
-   "score": "226"
-  },
-  {
-   "name": "News-image 20261129",
-   "pos": "1.546 dari 15.017",
-   "score": "975.958"
-  },
-  {
-   "name": "Rubik's Solver",
-   "pos": "3.151 dari 8.079",
-   "score": "685.918"
-  },
-  {
-   "name": "BTC race 4h",
-   "pos": "343 dari 5.440",
-   "score": "54.300.000"
+   "name": "Boost X daily 20261129",
+   "pos": "12 dari 414",
+   "score": "108"
   },
   {
    "name": "BTC race 24h",
-   "pos": "561 dari 5.111",
+   "pos": "581 dari 5.292",
    "score": "34.400.000"
   },
   {
-   "name": "Boost X daily 20261129",
-   "pos": "11 dari 372",
-   "score": "99"
+   "name": "BTC race 4h",
+   "pos": "350 dari 5.632",
+   "score": "54.300.000"
+  },
+  {
+   "name": "News-image 20261129",
+   "pos": "1.653 dari 15.691",
+   "score": "975.958"
+  },
+  {
+   "name": "X nine-seconds",
+   "pos": "71 dari 725",
+   "score": "464"
+  },
+  {
+   "name": "Rubik's Solver",
+   "pos": "3.258 dari 8.306",
+   "score": "685.918"
+  },
+  {
+   "name": "Token Radar R8",
+   "pos": "562 dari 23.405",
+   "score": "944.591"
+  },
+  {
+   "name": "Vibration Trend",
+   "pos": "1.413 dari 3.971",
+   "score": "100"
   }
  ],
  "status": "BTC 4h rebuild jalan 16:10 (maks 3 jam, target +$59,80); nine-seconds v4 post malam ini 19:15; rank watch per 30 menit 24 jam; donut-duel 21:00",
- "updated_at": "2026-11-30T19:55:42+07:00",
- "updated_label": "30 Nov 19:55 WIB"
+ "updated_at": "2026-11-30T21:19:15+07:00",
+ "updated_label": "30 Nov 21:19 WIB"
 }
