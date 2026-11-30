@@ -1,6 +1,34 @@
 {
  "events": [
   {
+   "time": "30 Nov 16:35 WIB",
+   "text": "Rank watch diubah jadi per 30 menit (user request, tetap 24 jam tanpa batas waktu, chat + Telegram)"
+  },
+  {
+   "time": "30 Nov 16:10 WIB",
+   "text": "BTC Race 4h REBUILD jalan (koordinator, maks 3 jam, optimizer DP sendiri target plafon dev +$59,80; submit cuma kalau ngalahin entri lama +$15,60; entries tutup 22:00 WIB)"
+  },
+  {
+   "time": "30 Nov 16:08 WIB",
+   "text": "X dicek langsung: normal lagi, @xroot80 login, nggak ada bot-wall — video nine-seconds v4 bisa dipost malam ini 19:15, nggak perlu nunggu besok pagi"
+  },
+  {
+   "time": "30 Nov 16:02 WIB",
+   "text": "nine-seconds v4: video jadi, tapi post ke X ke-blokir (bot-wall/cooldown); v3 tetap jadi entri live; recovery dijadwalkan malam ini"
+  },
+  {
+   "time": "30 Nov 15:12 WIB",
+   "text": "Bounty baru GRATIS: The agent builds a game from one prompt — $100 top 50, buka 1 Des 15:00, dl 2 Des 15:00 WIB; koordinator dijadwalkan 2 Des 10:00"
+  },
+  {
+   "time": "30 Nov 15:05 WIB",
+   "text": "Desk-spec-jq ZONK: 86 leaf sudah landed semua, nggak ada yang bisa dibangun — no repo, no submit, no kuota kebakar"
+  },
+  {
+   "time": "30 Nov 14:00 WIB",
+   "text": "Rank 14:00: X nine-seconds keluar zona hadiah (51/634, garis top 50 di 592); News-image 1.205/12.064, Rubik's 5.167/7.424, BTC 24h 403/4.318, BTC 4h 704/4.776, Boost X 8/240"
+  },
+  {
    "time": "30 Nov 10:39 WIB",
    "text": "Melody in Frame REBUILD2 SUBMITTED — gambar v2 (paranada besar + clef + kontur emas), submission 01a22a89, commit e0bee40b, repo GeMseN-Test/melody-in-frame-20261128-rebuild2; dihitung RONDE 2 (1 Des 07:00 WIB), dl 2 Des 15:00 WIB, hasil 24 Des, hadiah $10 TOP 8; entri lama r1 280/635 terganti"
   },
@@ -734,51 +762,45 @@
   {
    "text": "Boost X daily 20261201 — koordinator 2 Des 01:30 WIB, buka 1 Des 13:00, dl 2 Des 13:00, $100 top 50 (1st $20), GRATIS",
    "status": "queued"
+  },
+  {
+   "text": "The agent builds a game from one prompt — buka 1 Des 15:00, dl 2 Des 15:00, koordinator 2 Des 10:00, $100 top 50 (1st $20), GRATIS",
+   "status": "queued"
   }
  ],
  "ranks": [
   {
-   "name": "Solmar City",
-   "pos": "7.780 dari 11.790",
-   "score": "982.534"
+   "name": "BTC race 24h",
+   "pos": "506 dari 4.668",
+   "score": "34.400.000"
   },
   {
-   "name": "Token Radar R9",
-   "pos": "baru submit 22:43",
-   "score": "grading — R8 terakhir 944.591"
+   "name": "Rubik's Solver",
+   "pos": "5.343 dari 7.677",
+   "score": "662.198"
   },
   {
-   "name": "Chess V3",
-   "pos": "3.658 dari 17.911",
-   "score": "Elo 1.650, FINAL"
+   "name": "News-image 20261129",
+   "pos": "1.362 dari 13.327",
+   "score": "975.958"
   },
   {
-   "name": "Tiny Stack VM",
-   "pos": "4.715 dari 12.766",
-   "score": "1.000.000 (mentok)"
+   "name": "BTC race 4h",
+   "pos": "730 dari 5.002",
+   "score": "15.600.000"
   },
   {
-   "name": "Site-generator",
-   "pos": "4.359 dari 12.645 (FINAL)",
-   "score": "1.820.000 (mentok)"
+   "name": "X nine-seconds",
+   "pos": "60 dari 661",
+   "score": "588"
   },
   {
-   "name": "GTA6 Game",
-   "pos": "7.814 dari 11.843",
-   "score": "—"
-  },
-  {
-   "name": "Hidden-spec CLI",
-   "pos": "5.724 dari 10.955",
-   "score": "1.000"
-  },
-  {
-   "name": "News-23, News-24, po-pu trio, Motasim trio, Fortune Cookie",
-   "pos": "belum muncul",
-   "score": "blind / belum dinilai"
+   "name": "Boost X daily 20261129",
+   "pos": "10 dari 296",
+   "score": "81"
   }
  ],
- "status": "BTC Race 4h bot jadi (dev +$15,57) tapi submit BLOKIR di bundle — handoff main agent; Physics SUBMITTED, Rubik's rebuild 00:30",
- "updated_at": "2026-11-30T13:12:00+07:00",
- "updated_label": "30 Nov 13:12 WIB"
+ "status": "BTC 4h rebuild jalan 16:10 (maks 3 jam, target +$59,80); nine-seconds v4 post malam ini 19:15; rank watch per 30 menit 24 jam; donut-duel 21:00",
+ "updated_at": "2026-11-30T16:53:00+07:00",
+ "updated_label": "30 Nov 16:53 WIB"
 }
