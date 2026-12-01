@@ -235,23 +235,28 @@
   },
   {
    "name": "Agent Builds Game",
-   "pos": "28 dari 512",
+   "pos": "29 dari 516",
    "score": "545"
   },
   {
    "name": "Rubik's Solver",
-   "pos": "5.483 dari 11.773",
+   "pos": "5.550 dari 11.847",
    "score": "685.918"
   },
   {
+   "name": "Pump.fun Paper Trading Sprint",
+   "pos": "1.313 dari 1.483",
+   "score": "-522.109.439"
+  },
+  {
    "name": "Vibration Trend",
-   "pos": "1.683 dari 4.602",
+   "pos": "1.685 dari 4.610",
    "score": "100"
   }
  ],
  "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-02T01:55:17+07:00",
- "updated_label": "2 Des 01:55 WIB",
+ "updated_at": "2026-12-02T02:25:12+07:00",
+ "updated_label": "2 Des 02:25 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
