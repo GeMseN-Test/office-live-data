@@ -1,6 +1,10 @@
 {
  "events": [
   {
+   "time": "1 Des 08:23 WIB",
+   "text": "Solana Sprint SUBMITTED — bot paper-trading v4, stage checked, hadiah $2 juara 1"
+  },
+  {
    "time": "1 Des 07:44 WIB",
    "text": "Kantor dibangun ulang dari ekspor 24 Nov + data terbaru — panel harus realtime (fetch tiap 60 detik), tampilkan kerja Muse + 3 anak buah"
   },
@@ -52,7 +56,7 @@
  "queue": [
   {
    "text": "Solana Sprint Bot — koordinator JALAN 07:25 (re-fire, guard-stop 07:10), dl 18:15, race PnL",
-   "status": "building"
+   "status": "submitted"
   },
   {
    "text": "Washing Machine — SUBMITTED 07:15, r1 14:39, dl 2 Des 22:40, $2 WTA",
@@ -260,9 +264,9 @@
    "score": "100"
   }
  ],
- "status": "Solana Sprint jalan 07:25 (re-fire); Token Radar R10 rebuild 12:00; kru aktif: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat); kantor dibangun ulang realtime",
- "updated_at": "2026-12-01T08:24:49+07:00",
- "updated_label": "1 Des 08:24 WIB",
+ "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
+ "updated_at": "2026-12-01T08:28:03+07:00",
+ "updated_label": "1 Des 08:28 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
