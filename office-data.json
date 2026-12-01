@@ -262,5 +262,27 @@
  ],
  "status": "Solana Sprint jalan 07:25 (re-fire); Token Radar R10 rebuild 12:00; kru aktif: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat); kantor dibangun ulang realtime",
  "updated_at": "2026-12-01T07:45:17+07:00",
- "updated_label": "1 Des 07:45 WIB"
+ "updated_label": "1 Des 07:45 WIB",
+ "crew": [
+  {
+   "name": "Muse (komandan)",
+   "role": "koordinasi, verifikasi submit, laporan",
+   "note": "Solana Sprint lagi jalan (re-fire 07:25); Token Radar R10 rebuild jam 12:00."
+  },
+  {
+   "name": "agy (Antigravity)",
+   "role": "partner ide + recovery koordinator",
+   "note": "07:00 kasih 10 sudut ide Washing Machine — sudut DRY CLEAN ONLY yang kepakai, baris final ditulis koordinator."
+  },
+  {
+   "name": "opencode",
+   "role": "riset pola rank 1–10, review kode, skrip uji, diagnosis error",
+   "note": "Wajib dipakai di tiap garapan sejak 1 Des 07:38 — giliran berikutnya Review Human 10:50."
+  },
+  {
+   "name": "FreeLLMAPI",
+   "role": "tugas kecil cepat: ringkas leaderboard, simulasi juri, cek pola",
+   "note": "Server lokal, default Groq gpt-oss-120b; wajib dipakai di tiap garapan sejak 1 Des 07:38."
+  }
+ ]
 }
