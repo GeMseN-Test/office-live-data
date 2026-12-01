@@ -230,7 +230,7 @@
  "ranks": [
   {
    "name": "Boost X daily 20261129",
-   "pos": "20 dari 500",
+   "pos": "23 dari 512",
    "score": "148"
   },
   {
@@ -240,33 +240,38 @@
   },
   {
    "name": "News-image 20261129",
-   "pos": "3.025 dari 19.657",
+   "pos": "3.025 dari 19.639",
    "score": "975.958"
   },
   {
    "name": "X nine-seconds",
-   "pos": "74 dari 787",
-   "score": "610"
+   "pos": "73 dari 793",
+   "score": "611"
   },
   {
    "name": "Rubik's Solver",
-   "pos": "3.538 dari 8.926",
+   "pos": "3.594 dari 9.029",
    "score": "685.918"
   },
   {
    "name": "Token Radar R8",
-   "pos": "560 dari 23.558",
+   "pos": "560 dari 23.571",
    "score": "944.591"
   },
   {
+   "name": "Solana Sprint",
+   "pos": "1.299 dari 1.369",
+   "score": "-1.510.236.683"
+  },
+  {
    "name": "Vibration Trend",
-   "pos": "1.520 dari 4.196",
+   "pos": "1.530 dari 4.213",
    "score": "100"
   }
  ],
  "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-01T08:28:03+07:00",
- "updated_label": "1 Des 08:28 WIB",
+ "updated_at": "2026-12-01T08:54:37+07:00",
+ "updated_label": "1 Des 08:54 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
