@@ -226,8 +226,8 @@
  "ranks": [
   {
    "name": "Boost X daily 20261129",
-   "pos": "19 dari 497",
-   "score": "138"
+   "pos": "20 dari 500",
+   "score": "148"
   },
   {
    "name": "BTC race 24h",
@@ -241,28 +241,28 @@
   },
   {
    "name": "X nine-seconds",
-   "pos": "73 dari 784",
-   "score": "577"
+   "pos": "74 dari 787",
+   "score": "610"
   },
   {
    "name": "Rubik's Solver",
-   "pos": "3.512 dari 8.876",
+   "pos": "3.538 dari 8.926",
    "score": "685.918"
   },
   {
    "name": "Token Radar R8",
-   "pos": "560 dari 23.556",
+   "pos": "560 dari 23.558",
    "score": "944.591"
   },
   {
    "name": "Vibration Trend",
-   "pos": "1.518 dari 4.190",
+   "pos": "1.520 dari 4.196",
    "score": "100"
   }
  ],
  "status": "Solana Sprint jalan 07:25 (re-fire); Token Radar R10 rebuild 12:00; kru aktif: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat); kantor dibangun ulang realtime",
- "updated_at": "2026-12-01T08:13:16+07:00",
- "updated_label": "1 Des 08:13 WIB",
+ "updated_at": "2026-12-01T08:24:49+07:00",
+ "updated_label": "1 Des 08:24 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
