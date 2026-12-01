@@ -230,22 +230,22 @@
  "ranks": [
   {
    "name": "BTC race 24h",
-   "pos": "566 dari 6.000",
+   "pos": "565 dari 5.995",
    "score": "34.400.000"
   },
   {
    "name": "Agent Builds Game",
-   "pos": "30 dari 528",
+   "pos": "32 dari 531",
    "score": "546"
   },
   {
    "name": "Rubik's Solver",
-   "pos": "5.745 dari 12.082",
+   "pos": "5.801 dari 12.145",
    "score": "685.918"
   },
   {
    "name": "Pump.fun Paper Trading Sprint",
-   "pos": "1.344 dari 1.529",
+   "pos": "1.340 dari 1.524",
    "score": "-522.109.439"
   },
   {
@@ -255,8 +255,8 @@
   }
  ],
  "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-02T04:24:41+07:00",
- "updated_label": "2 Des 04:24 WIB",
+ "updated_at": "2026-12-02T04:54:58+07:00",
+ "updated_label": "2 Des 04:54 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
