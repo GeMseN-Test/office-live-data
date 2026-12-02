@@ -246,28 +246,28 @@
  "ranks": [
   {
    "name": "BTC Race 4H",
-   "pos": "1.927 dari 8.590",
+   "pos": "1.928 dari 8.612",
    "score": "76.700.000"
   },
   {
    "name": "Rubik's Solver",
-   "pos": "7.234 dari 13.952",
+   "pos": "7.352 dari 14.092",
    "score": "685.918"
   },
   {
    "name": "Token Radar R8",
-   "pos": "602 dari 24.236",
+   "pos": "603 dari 24.250",
    "score": "944.591"
   },
   {
    "name": "Vibration Trend",
-   "pos": "1.764 dari 4.809",
+   "pos": "1.768 dari 4.817",
    "score": "100"
   }
  ],
  "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-02T16:54:47+07:00",
- "updated_label": "2 Des 16:54 WIB",
+ "updated_at": "2026-12-02T17:26:59+07:00",
+ "updated_label": "2 Des 17:26 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
