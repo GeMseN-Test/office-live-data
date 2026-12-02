@@ -230,18 +230,18 @@
  "ranks": [
   {
    "name": "Agent Builds Game",
-   "pos": "33 dari 563",
-   "score": "674"
+   "pos": "33 dari 571",
+   "score": "676"
   },
   {
    "name": "Rubik's Solver",
-   "pos": "6.366 dari 12.792",
+   "pos": "6.395 dari 12.832",
    "score": "685.918"
   },
   {
    "name": "Cactus Desk",
-   "pos": "3 dari 115",
-   "score": "258"
+   "pos": "2 dari 117",
+   "score": "280"
   },
   {
    "name": "Pump.fun Paper Trading Sprint",
@@ -250,13 +250,13 @@
   },
   {
    "name": "Vibration Trend",
-   "pos": "1.710 dari 4.669",
+   "pos": "1.715 dari 4.676",
    "score": "100"
   }
  ],
  "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-02T08:25:00+07:00",
- "updated_label": "2 Des 08:25 WIB",
+ "updated_at": "2026-12-02T08:55:45+07:00",
+ "updated_label": "2 Des 08:55 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
