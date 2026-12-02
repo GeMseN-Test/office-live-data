@@ -55,6 +55,10 @@
     {
       "time": "2 Des 16:41 WIB",
       "text": "Last Words at 1 Percent SUBMITTED (entri 01a23621, stage scored)"
+    },
+    {
+      "time": "2 Des 16:47 WIB",
+      "text": "Dinner Table Argument Line SUBMITTED (entri 01a23625, stage scored)"
     }
   ],
   "queue": [
@@ -233,6 +237,10 @@
     {
       "text": "Last Words at 1 Percent — SUBMITTED 16:41, final 18:50, $2 top 6",
       "status": "submitted"
+    },
+    {
+      "text": "Dinner Table Argument Line — SUBMITTED 16:47, final 21:10, $2 top 5",
+      "status": "submitted"
     }
   ],
   "ranks": [
@@ -258,8 +266,8 @@
     }
   ],
   "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
-  "updated_at": "2026-12-02T16:41:00+07:00",
-  "updated_label": "2 Des 16:41 WIB",
+  "updated_at": "2026-12-02T16:47:00+07:00",
+  "updated_label": "2 Des 16:47 WIB",
   "crew": [
     {
       "name": "Muse (komandan)",
