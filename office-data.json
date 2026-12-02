@@ -268,18 +268,23 @@
  ],
  "ranks": [
   {
+   "name": "BTC Race 24h 20261201",
+   "pos": "1.133 dari 6.547",
+   "score": "40.300.000"
+  },
+  {
    "name": "BTC Race 4H",
    "pos": "1.797 dari 8.394",
    "score": "76.700.000"
   },
   {
    "name": "Nonogram Solver",
-   "pos": "4.609 dari 4.624",
+   "pos": "4.984 dari 5.001",
    "score": "300.000"
   },
   {
    "name": "Token Radar R8",
-   "pos": "601 dari 24.361",
+   "pos": "600 dari 24.370",
    "score": "944.591"
   },
   {
@@ -289,13 +294,13 @@
   },
   {
    "name": "Vibration Trend",
-   "pos": "169 dari 4.894",
+   "pos": "169 dari 4.909",
    "score": "100"
   }
  ],
  "status": "Vibration golf dijadwalkan 4 Des 02:17; Banana Cake GRATIS baru (buka 21:00); Vibration rebuild SUBMITTED 19:22; Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-02T22:25:06+07:00",
- "updated_label": "2 Des 22:25 WIB",
+ "updated_at": "2026-12-02T22:56:50+07:00",
+ "updated_label": "2 Des 22:56 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
