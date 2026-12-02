@@ -1,6 +1,10 @@
 {
  "events": [
   {
+   "time": "3 Des 02:01 WIB",
+   "text": "Horoscope SUBMITTED — baris Pisces merge-conflict 128 karakter, stage scored, final 3 Des 03:00 WIB, hadiah $2 top 3"
+  },
+  {
    "time": "1 Des 08:23 WIB",
    "text": "Solana Sprint SUBMITTED — bot paper-trading v4, stage checked, hadiah $2 juara 1"
   },
@@ -304,9 +308,9 @@
    "score": "100"
   }
  ],
- "status": "Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35",
+ "status": "Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
  "updated_at": "2026-12-03T01:55:04+07:00",
- "updated_label": "3 Des 01:55 WIB",
+ "updated_label": "3 Des 02:01 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
