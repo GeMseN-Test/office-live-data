@@ -229,39 +229,34 @@
  ],
  "ranks": [
   {
-   "name": "Boost X daily 20261201",
-   "pos": "45 dari 434",
-   "score": "124"
-  },
-  {
    "name": "BTC Race 4H",
-   "pos": "1.656 dari 7.737",
+   "pos": "1.697 dari 7.885",
    "score": "76.700.000"
   },
   {
    "name": "Agent Builds Game",
-   "pos": "42 dari 635",
-   "score": "744"
+   "pos": "41 dari 647",
+   "score": "745"
   },
   {
    "name": "Rubik's Solver",
-   "pos": "6.727 dari 13.326",
+   "pos": "6.757 dari 13.378",
    "score": "685.918"
   },
   {
    "name": "Cactus Desk",
-   "pos": "3 dari 128",
-   "score": "337"
+   "pos": "3 dari 129",
+   "score": "343"
   },
   {
    "name": "Vibration Trend",
-   "pos": "1.741 dari 4.747",
+   "pos": "1.742 dari 4.753",
    "score": "100"
   }
  ],
  "status": "Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-02T12:55:57+07:00",
- "updated_label": "2 Des 12:55 WIB",
+ "updated_at": "2026-12-02T13:26:05+07:00",
+ "updated_label": "2 Des 13:26 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
