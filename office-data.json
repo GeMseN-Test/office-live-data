@@ -253,6 +253,10 @@
   {
    "text": "Release Notes From Real Life — SUBMITTED 18:18, final 19:05, $2 top 8",
    "status": "submitted"
+  },
+  {
+   "text": "Banana Cake — BARU GRATIS, buka 21:00 malam ini, dl 3 Des 21:00, $2 WTA — nunggu slot kosong di rantai",
+   "status": "pending"
   }
  ],
  "ranks": [
@@ -277,9 +281,9 @@
    "score": "267"
   }
  ],
- "status": "Vibration rebuild SUBMITTED 19:22; Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
- "updated_at": "2026-12-02T19:25:03+07:00",
- "updated_label": "2 Des 19:25 WIB",
+ "status": "Banana Cake GRATIS baru (buka 21:00); Vibration rebuild SUBMITTED 19:22; Solana Sprint SUBMITTED 08:23; Review Human 10:50; Token Radar R10 12:00; Rubik's rebuild3 besok 06:05; kru: agy (ide) + opencode (review) + FreeLLMAPI (tugas cepat)",
+ "updated_at": "2026-12-02T19:50:00+07:00",
+ "updated_label": "2 Des 19:50 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
