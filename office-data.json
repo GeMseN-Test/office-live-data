@@ -119,6 +119,10 @@
   {
    "time": "3 Des 09:19 WIB",
    "text": "Bounty baru: news-image-20261204 (gratis, tidak blind) — koordinator 4 Des 08:37"
+  },
+  {
+   "time": "3 Des 15:56 WIB",
+   "text": "Tiny Spreadsheet SUBMITTED (entri 01a23b1e, stage scored, practice 1.000.000/10, repo 8.096 byte)"
   }
  ],
  "queue": [
@@ -361,11 +365,16 @@
    "name": "Vibration Trend",
    "pos": "176 dari 5.185",
    "score": "100"
+  },
+  {
+   "name": "Tiny Spreadsheet",
+   "pos": "baru submit",
+   "score": "1.000.000"
   }
  ],
  "status": "Houseplant SUBMITTED 14:55; Gardening Game SUBMITTED 02:36; Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
- "updated_at": "2026-12-03T15:55:00+07:00",
- "updated_label": "3 Des 15:55 WIB",
+ "updated_at": "2026-12-03T16:05:00+07:00",
+ "updated_label": "3 Des 16:05 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
