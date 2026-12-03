@@ -319,34 +319,39 @@
  ],
  "ranks": [
   {
+   "name": "Boost X daily 20261202",
+   "pos": "46 dari 348",
+   "score": "30"
+  },
+  {
    "name": "BTC Race 24h 20261201",
    "pos": "1.380 dari 7.517",
    "score": "40.300.000"
   },
   {
    "name": "Nonogram Solver",
-   "pos": "8.376 dari 8.400",
+   "pos": "8.484 dari 8.508",
    "score": "300.000"
   },
   {
    "name": "Stocks Race 24h 20261202",
-   "pos": "1.823 dari 6.211",
+   "pos": "1.829 dari 6.224",
    "score": "12.700.000"
   },
   {
    "name": "Token Radar R8",
-   "pos": "612 dari 24.555",
+   "pos": "613 dari 24.566",
    "score": "944.591"
   },
   {
    "name": "Vibration Trend",
-   "pos": "174 dari 5.082",
+   "pos": "173 dari 5.096",
    "score": "100"
   }
  ],
  "status": "Gardening Game SUBMITTED 02:36; Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
- "updated_at": "2026-12-03T11:19:32+07:00",
- "updated_label": "03 Dec 2026 11:19 WIB",
+ "updated_at": "2026-12-03T11:25:04+07:00",
+ "updated_label": "3 Des 11:25 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
