@@ -107,6 +107,10 @@
   {
    "time": "3 Des 08:56 WIB",
    "text": "Pitch a Game rebuild FINAL 424/3.199, skor 520,497, $0"
+  },
+  {
+   "time": "3 Des 09:19 WIB",
+   "text": "Bounty baru: news-image-20261204 (gratis, tidak blind) — koordinator 4 Des 08:37"
   }
  ],
  "queue": [
@@ -303,6 +307,10 @@
   },
   {
    "text": "Vibration golf lanjutan (target ≤260 byte, live 1.287 byte rank 165) — koordinator 4 Des 02:17, hard stop 05:17",
+   "status": "pending"
+  },
+  {
+   "text": "News-image 20261204 — BARU GRATIS, buka 4 Des 07:00, dl 6 Des 07:00, $100 top 50 — koordinator 4 Des 08:37",
    "status": "pending"
   }
  ],
