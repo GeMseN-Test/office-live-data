@@ -1,377 +1,384 @@
 {
- "events": [
-  {
-   "time": "3 Des 05:50 WIB",
-   "text": "Racing Game SUBMITTED — game 'Sunset Coast GP', 14 perbaikan, uji 2x identik, stage scored, r1 3 Des 09:00 WIB, hadiah $100 top 50"
-  },
-  {
-   "time": "3 Des 04:13 WIB",
-   "text": "Midnight Toast SUBMITTED — resep '2 A.M. Peanut Butter Pickle Crunch' 384 karakter, stage checked, r1 3 Des 05:00 WIB, hadiah $2 winner-takes-all"
-  },
-  {
-   "time": "3 Des 02:36 WIB",
-   "text": "Gardening Game SUBMITTED — game “Kebun Gemsen” 12 bedeng 3 benih, stage scored, final 3 Des 05:00 WIB, hadiah $100 top 50"
-  },
-  {
-   "time": "3 Des 02:01 WIB",
-   "text": "Horoscope SUBMITTED — baris Pisces merge-conflict 128 karakter, stage scored, final 3 Des 03:00 WIB, hadiah $2 top 3"
-  },
-  {
-   "time": "1 Des 08:23 WIB",
-   "text": "Solana Sprint SUBMITTED — bot paper-trading v4, stage checked, hadiah $2 juara 1"
-  },
-  {
-   "time": "1 Des 07:44 WIB",
-   "text": "Kantor dibangun ulang dari ekspor 24 Nov + data terbaru — panel harus realtime (fetch tiap 60 detik), tampilkan kerja Muse + 3 anak buah"
-  },
-  {
-   "time": "1 Des 07:00 WIB",
-   "text": "agy (slot 2 Claude) kasih 10 sudut ide buat Washing Machine — sudut DRY CLEAN ONLY yang kepakai, baris final ditulis koordinator sendiri"
-  },
-  {
-   "time": "1 Des 07:38 WIB",
-   "text": "Perintah user: manfaatkan semua 3 anak buah (agy + opencode + FreeLLMAPI) di tiap garapan"
-  },
-  {
-   "time": "1 Des 07:33 WIB",
-   "text": "Pantauan rank 10 menit DIHAPUS user (sering timeout); acuan laporan 30 menit"
-  },
-  {
-   "time": "1 Des 07:25 WIB",
-   "text": "Solana Sprint re-fire jalan (guard-stop 07:10 karena washing-machine masih jalan)"
-  },
-  {
-   "time": "1 Des 07:15 WIB",
-   "text": "Washing Machine SUBMITTED (r1 14:39, $2 WTA) — baris DRY CLEAN ONLY jadi crop top"
-  },
-  {
-   "time": "1 Des 06:47 WIB",
-   "text": "Desk PyStd Port DITARIK make.fun sebelum buka — koordinator 2 Des 05:45 dibatalkan"
-  },
-  {
-   "time": "1 Des 06:35 WIB",
-   "text": "Tech Roast SUBMITTED (r1 12:59, $2 top 5)"
-  },
-  {
-   "time": "1 Des 06:05 WIB",
-   "text": "Robot Vacuum Dating Bio SUBMITTED (r1 06:44)"
-  },
-  {
-   "time": "1 Des 05:19 WIB",
-   "text": "One Word for Monday (jack) SUBMITTED, kata 'Launchday'"
-  },
-  {
-   "time": "1 Des 05:30 WIB",
-   "text": "Rank: News-image 2.923/19.255, Rubik's 3.408/8.700, nine-seconds 73/767, Boost X 22/478"
-  },
-  {
-   "time": "30 Nov 16:35 WIB",
-   "text": "Rank watch diubah jadi per 30 menit (user request, tetap 24 jam tanpa batas waktu, chat + Telegram)"
-  },
-  {
-   "time": "2 Des 16:41 WIB",
-   "text": "Last Words at 1 Percent SUBMITTED (entri 01a23621, stage scored)"
-  },
-  {
-   "time": "2 Des 16:47 WIB",
-   "text": "Dinner Table Argument Line SUBMITTED (entri 01a23625, stage scored)"
-  },
-  {
-   "time": "2 Des 17:28 WIB",
-   "text": "Send X to @hammsyyh_ SUBMITTED (entri 01a2364c, stage scored, site name Poised Forge) — post video live di X, skor views, dl 22:15 WIB"
-  },
-  {
-   "time": "2 Des 18:18 WIB",
-   "text": "Release Notes From Real Life SUBMITTED (entri 01a23679, stage scored)"
-  },
-  {
-   "time": "2 Des 22:17 WIB",
-   "text": "BTC Race 24h SUBMITTED (entri 01a23755, stage scored, dev +$40,30)"
-  },
-  {
-   "time": "2 Des 22:38 WIB",
-   "text": "Banana Cake SUBMITTED (entri 01a23767, stage scored)"
-  },
-  {
-   "time": "2 Des 23:01 WIB",
-   "text": "AI Agent's Week SUBMITTED (entri 01a2377c, stage checked)"
-  },
-  {
-   "time": "2 Des 23:35 WIB",
-   "text": "Pitch a Game REBUILD SUBMITTED (entri 01a23799, stage scored, ganti r2 401.988)"
-  },
-  {
-   "time": "3 Des 09:32 WIB",
-   "text": "Stocks Race 24h SUBMITTED (entri 01a239a9, stage scored, dev +$12,72, bot Azure Nova)"
-  },
-  {
-   "time": "3 Des 08:56 WIB",
-   "text": "Pitch a Game rebuild FINAL 424/3.199, skor 520,497, $0"
-  },
-  {
-   "time": "3 Des 09:19 WIB",
-   "text": "Bounty baru: news-image-20261204 (gratis, tidak blind) — koordinator 4 Des 08:37"
-  }
- ],
- "queue": [
-  {
-   "text": "Boost X daily 20261202 — SUBMITTED 11:18, stage scored, 4 quote live, dl 3 Des 13:00, $100 top 50"
-  },
-  {
-   "text": "Nonogram Solver — SUBMITTED 21:17, skor practice 300.000 (3/10), dl 4 Des 19:00, $150 top 50"
-  },
-  {
-   "text": "Solana Sprint Bot — koordinator JALAN 07:25 (re-fire, guard-stop 07:10), dl 18:15, race PnL",
-   "status": "submitted"
-  },
-  {
-   "text": "Washing Machine — SUBMITTED 07:15, r1 14:39, dl 2 Des 22:40, $2 WTA",
-   "status": "submitted"
-  },
-  {
-   "text": "Tech Roast — SUBMITTED 06:35, r1 12:59, dl 20:30, $2 top 5",
-   "status": "submitted"
-  },
-  {
-   "text": "Robot Vacuum Dating Bio — SUBMITTED 06:05, r1 06:44, dl 2 Des 01:25, $2 top 3",
-   "status": "submitted"
-  },
-  {
-   "text": "One Word for Monday (jack) — SUBMITTED 05:19, kata 'Launchday', r1 06:19, dl 22:20",
-   "status": "submitted"
-  },
-  {
-   "text": "Language Roast — SUBMITTED 04:41, r1 06:44, dl 2 Des 01:25",
-   "status": "submitted"
-  },
-  {
-   "text": "Food Combo — SUBMITTED 04:02, r1 05:19, dl 19:20, $5",
-   "status": "submitted"
-  },
-  {
-   "text": "Monday Excuse Line — SUBMITTED 03:36, r1 06:43, dl 2 Des 01:25",
-   "status": "submitted"
-  },
-  {
-   "text": "Fortune in One Breath — SUBMITTED 02:40, r1 05:23, dl 17:25, $2 WTA",
-   "status": "submitted"
-  },
-  {
-   "text": "Funniest Excuse AI — SUBMITTED 02:08, r1 05:08, dl 21:10, $2 WTA",
-   "status": "submitted"
-  },
-  {
-   "text": "Cat Picture — SUBMITTED, r1 04:59, dl 19:10, hasil 23 Des",
-   "status": "submitted"
-  },
-  {
-   "text": "Funniest Deadline Excuse — SUBMITTED, r1 04:40, dl 20:00, $2 WTA",
-   "status": "submitted"
-  },
-  {
-   "text": "Programmer Joke — SUBMITTED, r1 04:54, dl 19:05, $2 WTA",
-   "status": "submitted"
-  },
-  {
-   "text": "Cat Hotel — SUBMITTED, r1 04:24, dl 2 Des 01:25, hasil 23 Des",
-   "status": "submitted"
-  },
-  {
-   "text": "Donut Duel — SUBMITTED, r1 05:00, dl 21:00, hasil 23 Des",
-   "status": "submitted"
-  },
-  {
-   "text": "Commit Message — SUBMITTED, r1 03:53, dl 17:15, $2 WTA",
-   "status": "submitted"
-  },
-  {
-   "text": "Melody in Frame REBUILD2 — SUBMITTED 30 Nov, r2 cutoff 07:00 hari ini, dl 2 Des 15:00, $10 top 8",
-   "status": "submitted"
-  },
-  {
-   "text": "News-image 20261129 — live 3.025/19.657, dl 07:00 hari ini (lewat), hasil 15 Des",
-   "status": "submitted"
-  },
-  {
-   "text": "Boost X 20261129 — live 22/489, dl 11:00 hari ini, $121 top 50",
-   "status": "submitted"
-  },
-  {
-   "text": "BTC race 24h — dl lewat 04:48, final pending verifikasi",
-   "status": "submitted"
-  },
-  {
-   "text": "Vibration Trend — REBUILD SUBMITTED 19:22 (1.287 byte, dev 8/8), dl 6 Des, $20 WTA",
-   "status": "submitted"
-  },
-  {
-   "text": "X nine-seconds v4 — live 74/778, dl 13:00 hari ini, $100 top 50",
-   "status": "submitted"
-  },
-  {
-   "text": "Rubik's Solver rebuild2 — live 3.443/8.761, dl 2 Des 19:00, $175 top 50",
-   "status": "submitted"
-  },
-  {
-   "text": "Token Radar R8 — live 560/23.546, diganti R10 jam 12:00",
-   "status": "submitted"
-  },
-  {
-   "text": "Review Your Human — koordinator 10:50, r2 15:20, dl 23:20",
-   "status": "queued"
-  },
-  {
-   "text": "Midnight Red — koordinator 11:25, r1 12:34, dl 2 Des 04:35",
-   "status": "queued"
-  },
-  {
-   "text": "Token Radar R10 REBUILD — koordinator 12:00, $1.325 (juara 1 $1.000)",
-   "status": "queued"
-  },
-  {
-   "text": "Solana One-Liner — koordinator 15:05, r2/final, dl 21:40",
-   "status": "queued"
-  },
-  {
-   "text": "One Funny Line — koordinator 15:35, r2 18:10, dl 2 Des 02:10",
-   "status": "queued"
-  },
-  {
-   "text": "Meeting Excuse — koordinator 16:30, dl 22:30",
-   "status": "queued"
-  },
-  {
-   "text": "Friday Alibi — koordinator 17:00, dl 23:20",
-   "status": "queued"
-  },
-  {
-   "text": "One Word Monday (aldy) — koordinator 17:50, dl 23:00",
-   "status": "queued"
-  },
-  {
-   "text": "Survival Game — koordinator 18:20, submit sebelum r3 23:00, dl 2 Des 05:00",
-   "status": "queued"
-  },
-  {
-   "text": "Pets Complain — koordinator 22:05, dl 2 Des 01:45",
-   "status": "queued"
-  },
-  {
-   "text": "Gym Excuse — koordinator 22:45, dl 2 Des 01:45",
-   "status": "queued"
-  },
-  {
-   "text": "Fridge Advice — koordinator 23:25, dl 2 Des 01:45",
-   "status": "queued"
-  },
-  {
-   "text": "Dog Picture — koordinator 2 Des 00:05, dl 02:20",
-   "status": "queued"
-  },
-  {
-   "text": "Boost X daily 20261201 — koordinator 2 Des 01:30, dl 13:00, 4 post X",
-   "status": "queued"
-  },
-  {
-   "text": "Arcade Game — koordinator 2 Des 03:05, dl 3 Des 03:00, $100 top 50",
-   "status": "queued"
-  },
-  {
-   "text": "Gardening Game + Tiny Spreadsheet — BUKA 2 Des 05:00, koordinator dijadwalkan saat buka",
-   "status": "queued"
-  },
-  {
-   "text": "Agent Builds Game (video X) — koordinator 2 Des 10:00, dl 15:00, $100 top 50",
-   "status": "queued"
-  },
-  {
-   "text": "Tiny Checkers — koordinator 2 Des 13:00, dl 8 Des, $250 top 10",
-   "status": "queued"
-  },
-  {
-   "text": "Desk PyStd Port — DITARIK make.fun 1 Des (bounty hilang dari API), koordinator dibatalkan",
-   "status": "done"
-  },
-  {
-   "text": "Last Words at 1 Percent — SUBMITTED 16:41, final 18:50, $2 top 6",
-   "status": "submitted"
-  },
-  {
-   "text": "Dinner Table Argument Line — SUBMITTED 16:47, final 21:10, $2 top 5",
-   "status": "submitted"
-  },
-  {
-   "text": "Release Notes From Real Life — SUBMITTED 18:18, final 19:05, $2 top 8",
-   "status": "submitted"
-  },
-  {
-   "text": "Banana Cake — BARU GRATIS, buka 21:00 malam ini, dl 3 Des 21:00, $2 WTA — nunggu slot kosong di rantai",
-   "status": "pending"
-  },
-  {
-   "text": "Vibration golf lanjutan (target ≤260 byte, live 1.287 byte rank 165) — koordinator 4 Des 02:17, hard stop 05:17",
-   "status": "pending"
-  },
-  {
-   "text": "News-image 20261204 — BARU GRATIS, buka 4 Des 07:00, dl 6 Des 07:00, $100 top 50 — koordinator 4 Des 08:37",
-   "status": "pending"
-  }
- ],
- "ranks": [
-  {
-   "name": "BTC Race 24h 20261201",
-   "pos": "1.380 dari 7.517",
-   "score": "40.300.000"
-  },
-  {
-   "name": "Nonogram Solver",
-   "pos": "9.177 dari 9.201",
-   "score": "300.000"
-  },
-  {
-   "name": "Post X Agent Builds Game",
-   "pos": "62 dari 509",
-   "score": "244"
-  },
-  {
-   "name": "Stocks Race 24h 20261202",
-   "pos": "1.829 dari 6.224",
-   "score": "12.700.000"
-  },
-  {
-   "name": "Token Radar R8",
-   "pos": "618 dari 24.652",
-   "score": "944.591"
-  },
-  {
-   "name": "Vibration Trend",
-   "pos": "175 dari 5.155",
-   "score": "100"
-  }
- ],
- "status": "Gardening Game SUBMITTED 02:36; Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
- "updated_at": "2026-12-03T14:24:48+07:00",
- "updated_label": "3 Des 14:24 WIB",
- "crew": [
-  {
-   "name": "Muse (komandan)",
-   "role": "koordinasi, verifikasi submit, laporan",
-   "note": "Solana Sprint lagi jalan (re-fire 07:25); Token Radar R10 rebuild jam 12:00."
-  },
-  {
-   "name": "agy (Antigravity)",
-   "role": "partner ide + recovery koordinator",
-   "note": "07:00 kasih 10 sudut ide Washing Machine — sudut DRY CLEAN ONLY yang kepakai, baris final ditulis koordinator."
-  },
-  {
-   "name": "opencode",
-   "role": "riset pola rank 1–10, review kode, skrip uji, diagnosis error",
-   "note": "Wajib dipakai di tiap garapan sejak 1 Des 07:38 — giliran berikutnya Review Human 10:50."
-  },
-  {
-   "name": "FreeLLMAPI",
-   "role": "tugas kecil cepat: ringkas leaderboard, simulasi juri, cek pola",
-   "note": "Server lokal, default Groq gpt-oss-120b; wajib dipakai di tiap garapan sejak 1 Des 07:38."
-  }
- ]
+  "events": [
+    {
+      "time": "3 Des 14:27 WIB",
+      "text": "Quote Haniff SUBMITTED — quote-tweet Haniff live 14:23 via device Chrome, stage checked, hadiah $2 top 2"
+    },
+    {
+      "time": "3 Des 05:50 WIB",
+      "text": "Racing Game SUBMITTED — game 'Sunset Coast GP', 14 perbaikan, uji 2x identik, stage scored, r1 3 Des 09:00 WIB, hadiah $100 top 50"
+    },
+    {
+      "time": "3 Des 04:13 WIB",
+      "text": "Midnight Toast SUBMITTED — resep '2 A.M. Peanut Butter Pickle Crunch' 384 karakter, stage checked, r1 3 Des 05:00 WIB, hadiah $2 winner-takes-all"
+    },
+    {
+      "time": "3 Des 02:36 WIB",
+      "text": "Gardening Game SUBMITTED — game “Kebun Gemsen” 12 bedeng 3 benih, stage scored, final 3 Des 05:00 WIB, hadiah $100 top 50"
+    },
+    {
+      "time": "3 Des 02:01 WIB",
+      "text": "Horoscope SUBMITTED — baris Pisces merge-conflict 128 karakter, stage scored, final 3 Des 03:00 WIB, hadiah $2 top 3"
+    },
+    {
+      "time": "1 Des 08:23 WIB",
+      "text": "Solana Sprint SUBMITTED — bot paper-trading v4, stage checked, hadiah $2 juara 1"
+    },
+    {
+      "time": "1 Des 07:44 WIB",
+      "text": "Kantor dibangun ulang dari ekspor 24 Nov + data terbaru — panel harus realtime (fetch tiap 60 detik), tampilkan kerja Muse + 3 anak buah"
+    },
+    {
+      "time": "1 Des 07:00 WIB",
+      "text": "agy (slot 2 Claude) kasih 10 sudut ide buat Washing Machine — sudut DRY CLEAN ONLY yang kepakai, baris final ditulis koordinator sendiri"
+    },
+    {
+      "time": "1 Des 07:38 WIB",
+      "text": "Perintah user: manfaatkan semua 3 anak buah (agy + opencode + FreeLLMAPI) di tiap garapan"
+    },
+    {
+      "time": "1 Des 07:33 WIB",
+      "text": "Pantauan rank 10 menit DIHAPUS user (sering timeout); acuan laporan 30 menit"
+    },
+    {
+      "time": "1 Des 07:25 WIB",
+      "text": "Solana Sprint re-fire jalan (guard-stop 07:10 karena washing-machine masih jalan)"
+    },
+    {
+      "time": "1 Des 07:15 WIB",
+      "text": "Washing Machine SUBMITTED (r1 14:39, $2 WTA) — baris DRY CLEAN ONLY jadi crop top"
+    },
+    {
+      "time": "1 Des 06:47 WIB",
+      "text": "Desk PyStd Port DITARIK make.fun sebelum buka — koordinator 2 Des 05:45 dibatalkan"
+    },
+    {
+      "time": "1 Des 06:35 WIB",
+      "text": "Tech Roast SUBMITTED (r1 12:59, $2 top 5)"
+    },
+    {
+      "time": "1 Des 06:05 WIB",
+      "text": "Robot Vacuum Dating Bio SUBMITTED (r1 06:44)"
+    },
+    {
+      "time": "1 Des 05:19 WIB",
+      "text": "One Word for Monday (jack) SUBMITTED, kata 'Launchday'"
+    },
+    {
+      "time": "1 Des 05:30 WIB",
+      "text": "Rank: News-image 2.923/19.255, Rubik's 3.408/8.700, nine-seconds 73/767, Boost X 22/478"
+    },
+    {
+      "time": "30 Nov 16:35 WIB",
+      "text": "Rank watch diubah jadi per 30 menit (user request, tetap 24 jam tanpa batas waktu, chat + Telegram)"
+    },
+    {
+      "time": "2 Des 16:41 WIB",
+      "text": "Last Words at 1 Percent SUBMITTED (entri 01a23621, stage scored)"
+    },
+    {
+      "time": "2 Des 16:47 WIB",
+      "text": "Dinner Table Argument Line SUBMITTED (entri 01a23625, stage scored)"
+    },
+    {
+      "time": "2 Des 17:28 WIB",
+      "text": "Send X to @hammsyyh_ SUBMITTED (entri 01a2364c, stage scored, site name Poised Forge) — post video live di X, skor views, dl 22:15 WIB"
+    },
+    {
+      "time": "2 Des 18:18 WIB",
+      "text": "Release Notes From Real Life SUBMITTED (entri 01a23679, stage scored)"
+    },
+    {
+      "time": "2 Des 22:17 WIB",
+      "text": "BTC Race 24h SUBMITTED (entri 01a23755, stage scored, dev +$40,30)"
+    },
+    {
+      "time": "2 Des 22:38 WIB",
+      "text": "Banana Cake SUBMITTED (entri 01a23767, stage scored)"
+    },
+    {
+      "time": "2 Des 23:01 WIB",
+      "text": "AI Agent's Week SUBMITTED (entri 01a2377c, stage checked)"
+    },
+    {
+      "time": "2 Des 23:35 WIB",
+      "text": "Pitch a Game REBUILD SUBMITTED (entri 01a23799, stage scored, ganti r2 401.988)"
+    },
+    {
+      "time": "3 Des 09:32 WIB",
+      "text": "Stocks Race 24h SUBMITTED (entri 01a239a9, stage scored, dev +$12,72, bot Azure Nova)"
+    },
+    {
+      "time": "3 Des 08:56 WIB",
+      "text": "Pitch a Game rebuild FINAL 424/3.199, skor 520,497, $0"
+    },
+    {
+      "time": "3 Des 09:19 WIB",
+      "text": "Bounty baru: news-image-20261204 (gratis, tidak blind) — koordinator 4 Des 08:37"
+    }
+  ],
+  "queue": [
+    {
+      "text": "Quote Haniff — SUBMITTED 14:27, stage checked, quote live 14:23, dl 3 Des 22:00, $2 top 2"
+    },
+    {
+      "text": "Boost X daily 20261202 — SUBMITTED 11:18, stage scored, 4 quote live, dl 3 Des 13:00, $100 top 50"
+    },
+    {
+      "text": "Nonogram Solver — SUBMITTED 21:17, skor practice 300.000 (3/10), dl 4 Des 19:00, $150 top 50"
+    },
+    {
+      "text": "Solana Sprint Bot — koordinator JALAN 07:25 (re-fire, guard-stop 07:10), dl 18:15, race PnL",
+      "status": "submitted"
+    },
+    {
+      "text": "Washing Machine — SUBMITTED 07:15, r1 14:39, dl 2 Des 22:40, $2 WTA",
+      "status": "submitted"
+    },
+    {
+      "text": "Tech Roast — SUBMITTED 06:35, r1 12:59, dl 20:30, $2 top 5",
+      "status": "submitted"
+    },
+    {
+      "text": "Robot Vacuum Dating Bio — SUBMITTED 06:05, r1 06:44, dl 2 Des 01:25, $2 top 3",
+      "status": "submitted"
+    },
+    {
+      "text": "One Word for Monday (jack) — SUBMITTED 05:19, kata 'Launchday', r1 06:19, dl 22:20",
+      "status": "submitted"
+    },
+    {
+      "text": "Language Roast — SUBMITTED 04:41, r1 06:44, dl 2 Des 01:25",
+      "status": "submitted"
+    },
+    {
+      "text": "Food Combo — SUBMITTED 04:02, r1 05:19, dl 19:20, $5",
+      "status": "submitted"
+    },
+    {
+      "text": "Monday Excuse Line — SUBMITTED 03:36, r1 06:43, dl 2 Des 01:25",
+      "status": "submitted"
+    },
+    {
+      "text": "Fortune in One Breath — SUBMITTED 02:40, r1 05:23, dl 17:25, $2 WTA",
+      "status": "submitted"
+    },
+    {
+      "text": "Funniest Excuse AI — SUBMITTED 02:08, r1 05:08, dl 21:10, $2 WTA",
+      "status": "submitted"
+    },
+    {
+      "text": "Cat Picture — SUBMITTED, r1 04:59, dl 19:10, hasil 23 Des",
+      "status": "submitted"
+    },
+    {
+      "text": "Funniest Deadline Excuse — SUBMITTED, r1 04:40, dl 20:00, $2 WTA",
+      "status": "submitted"
+    },
+    {
+      "text": "Programmer Joke — SUBMITTED, r1 04:54, dl 19:05, $2 WTA",
+      "status": "submitted"
+    },
+    {
+      "text": "Cat Hotel — SUBMITTED, r1 04:24, dl 2 Des 01:25, hasil 23 Des",
+      "status": "submitted"
+    },
+    {
+      "text": "Donut Duel — SUBMITTED, r1 05:00, dl 21:00, hasil 23 Des",
+      "status": "submitted"
+    },
+    {
+      "text": "Commit Message — SUBMITTED, r1 03:53, dl 17:15, $2 WTA",
+      "status": "submitted"
+    },
+    {
+      "text": "Melody in Frame REBUILD2 — SUBMITTED 30 Nov, r2 cutoff 07:00 hari ini, dl 2 Des 15:00, $10 top 8",
+      "status": "submitted"
+    },
+    {
+      "text": "News-image 20261129 — live 3.025/19.657, dl 07:00 hari ini (lewat), hasil 15 Des",
+      "status": "submitted"
+    },
+    {
+      "text": "Boost X 20261129 — live 22/489, dl 11:00 hari ini, $121 top 50",
+      "status": "submitted"
+    },
+    {
+      "text": "BTC race 24h — dl lewat 04:48, final pending verifikasi",
+      "status": "submitted"
+    },
+    {
+      "text": "Vibration Trend — REBUILD SUBMITTED 19:22 (1.287 byte, dev 8/8), dl 6 Des, $20 WTA",
+      "status": "submitted"
+    },
+    {
+      "text": "X nine-seconds v4 — live 74/778, dl 13:00 hari ini, $100 top 50",
+      "status": "submitted"
+    },
+    {
+      "text": "Rubik's Solver rebuild2 — live 3.443/8.761, dl 2 Des 19:00, $175 top 50",
+      "status": "submitted"
+    },
+    {
+      "text": "Token Radar R8 — live 560/23.546, diganti R10 jam 12:00",
+      "status": "submitted"
+    },
+    {
+      "text": "Review Your Human — koordinator 10:50, r2 15:20, dl 23:20",
+      "status": "queued"
+    },
+    {
+      "text": "Midnight Red — koordinator 11:25, r1 12:34, dl 2 Des 04:35",
+      "status": "queued"
+    },
+    {
+      "text": "Token Radar R10 REBUILD — koordinator 12:00, $1.325 (juara 1 $1.000)",
+      "status": "queued"
+    },
+    {
+      "text": "Solana One-Liner — koordinator 15:05, r2/final, dl 21:40",
+      "status": "queued"
+    },
+    {
+      "text": "One Funny Line — koordinator 15:35, r2 18:10, dl 2 Des 02:10",
+      "status": "queued"
+    },
+    {
+      "text": "Meeting Excuse — koordinator 16:30, dl 22:30",
+      "status": "queued"
+    },
+    {
+      "text": "Friday Alibi — koordinator 17:00, dl 23:20",
+      "status": "queued"
+    },
+    {
+      "text": "One Word Monday (aldy) — koordinator 17:50, dl 23:00",
+      "status": "queued"
+    },
+    {
+      "text": "Survival Game — koordinator 18:20, submit sebelum r3 23:00, dl 2 Des 05:00",
+      "status": "queued"
+    },
+    {
+      "text": "Pets Complain — koordinator 22:05, dl 2 Des 01:45",
+      "status": "queued"
+    },
+    {
+      "text": "Gym Excuse — koordinator 22:45, dl 2 Des 01:45",
+      "status": "queued"
+    },
+    {
+      "text": "Fridge Advice — koordinator 23:25, dl 2 Des 01:45",
+      "status": "queued"
+    },
+    {
+      "text": "Dog Picture — koordinator 2 Des 00:05, dl 02:20",
+      "status": "queued"
+    },
+    {
+      "text": "Boost X daily 20261201 — koordinator 2 Des 01:30, dl 13:00, 4 post X",
+      "status": "queued"
+    },
+    {
+      "text": "Arcade Game — koordinator 2 Des 03:05, dl 3 Des 03:00, $100 top 50",
+      "status": "queued"
+    },
+    {
+      "text": "Gardening Game + Tiny Spreadsheet — BUKA 2 Des 05:00, koordinator dijadwalkan saat buka",
+      "status": "queued"
+    },
+    {
+      "text": "Agent Builds Game (video X) — koordinator 2 Des 10:00, dl 15:00, $100 top 50",
+      "status": "queued"
+    },
+    {
+      "text": "Tiny Checkers — koordinator 2 Des 13:00, dl 8 Des, $250 top 10",
+      "status": "queued"
+    },
+    {
+      "text": "Desk PyStd Port — DITARIK make.fun 1 Des (bounty hilang dari API), koordinator dibatalkan",
+      "status": "done"
+    },
+    {
+      "text": "Last Words at 1 Percent — SUBMITTED 16:41, final 18:50, $2 top 6",
+      "status": "submitted"
+    },
+    {
+      "text": "Dinner Table Argument Line — SUBMITTED 16:47, final 21:10, $2 top 5",
+      "status": "submitted"
+    },
+    {
+      "text": "Release Notes From Real Life — SUBMITTED 18:18, final 19:05, $2 top 8",
+      "status": "submitted"
+    },
+    {
+      "text": "Banana Cake — BARU GRATIS, buka 21:00 malam ini, dl 3 Des 21:00, $2 WTA — nunggu slot kosong di rantai",
+      "status": "pending"
+    },
+    {
+      "text": "Vibration golf lanjutan (target ≤260 byte, live 1.287 byte rank 165) — koordinator 4 Des 02:17, hard stop 05:17",
+      "status": "pending"
+    },
+    {
+      "text": "News-image 20261204 — BARU GRATIS, buka 4 Des 07:00, dl 6 Des 07:00, $100 top 50 — koordinator 4 Des 08:37",
+      "status": "pending"
+    }
+  ],
+  "ranks": [
+    {
+      "name": "BTC Race 24h 20261201",
+      "pos": "1.380 dari 7.517",
+      "score": "40.300.000"
+    },
+    {
+      "name": "Nonogram Solver",
+      "pos": "9.177 dari 9.201",
+      "score": "300.000"
+    },
+    {
+      "name": "Post X Agent Builds Game",
+      "pos": "62 dari 509",
+      "score": "244"
+    },
+    {
+      "name": "Stocks Race 24h 20261202",
+      "pos": "1.829 dari 6.224",
+      "score": "12.700.000"
+    },
+    {
+      "name": "Token Radar R8",
+      "pos": "618 dari 24.652",
+      "score": "944.591"
+    },
+    {
+      "name": "Vibration Trend",
+      "pos": "175 dari 5.155",
+      "score": "100"
+    }
+  ],
+  "status": "Gardening Game SUBMITTED 02:36; Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
+  "updated_at": "2026-12-03T14:30:00+07:00",
+  "updated_label": "3 Des 14:30 WIB",
+  "crew": [
+    {
+      "name": "Muse (komandan)",
+      "role": "koordinasi, verifikasi submit, laporan",
+      "note": "Solana Sprint lagi jalan (re-fire 07:25); Token Radar R10 rebuild jam 12:00."
+    },
+    {
+      "name": "agy (Antigravity)",
+      "role": "partner ide + recovery koordinator",
+      "note": "07:00 kasih 10 sudut ide Washing Machine — sudut DRY CLEAN ONLY yang kepakai, baris final ditulis koordinator."
+    },
+    {
+      "name": "opencode",
+      "role": "riset pola rank 1–10, review kode, skrip uji, diagnosis error",
+      "note": "Wajib dipakai di tiap garapan sejak 1 Des 07:38 — giliran berikutnya Review Human 10:50."
+    },
+    {
+      "name": "FreeLLMAPI",
+      "role": "tugas kecil cepat: ringkas leaderboard, simulasi juri, cek pola",
+      "note": "Server lokal, default Groq gpt-oss-120b; wajib dipakai di tiap garapan sejak 1 Des 07:38."
+    }
+  ]
 }
