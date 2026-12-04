@@ -358,33 +358,38 @@
  "ranks": [
   {
    "name": "News-image 20261203",
-   "pos": "4.808 dari 14.397",
+   "pos": "4.860 dari 14.567",
    "score": "972.986"
   },
   {
+   "name": "News-image 20261204",
+   "pos": "5.998 dari 7.027",
+   "score": "932.157"
+  },
+  {
    "name": "Nonogram Solver",
-   "pos": "14.116 dari 15.241",
+   "pos": "14.154 dari 15.289",
    "score": "500.000"
   },
   {
    "name": "Tiny Checkers",
-   "pos": "9.863 dari 10.657",
+   "pos": "9.914 dari 10.712",
    "score": "763"
   },
   {
    "name": "Token Radar R8",
-   "pos": "635 dari 26.214",
+   "pos": "635 dari 26.277",
    "score": "944.591"
   },
   {
    "name": "Vibration Trend",
-   "pos": "46 dari 6.117",
+   "pos": "46 dari 6.140",
    "score": "100"
   }
  ],
  "status": "News-image 20261203 SUBMITTED 06:40; Vibration golf SUBMITTED 19:21; Tiny Checkers SUBMITTED 18:08; Kitten Showdown SUBMITTED 17:09; Houseplant SUBMITTED 14:55; Gardening Game SUBMITTED 02:36; Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
- "updated_at": "2026-12-04T18:55:46+07:00",
- "updated_label": "4 Des 18:55 WIB",
+ "updated_at": "2026-12-04T19:25:10+07:00",
+ "updated_label": "4 Des 19:25 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
