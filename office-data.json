@@ -365,34 +365,39 @@
  ],
  "ranks": [
   {
+   "name": "Boost X 20261205",
+   "pos": "1 dari 39",
+   "score": "81"
+  },
+  {
    "name": "News-image 20261205",
-   "pos": "11.646 dari 12.532",
+   "pos": "11.921 dari 12.812",
    "score": "921.128"
   },
   {
    "name": "Tiny Checkers",
-   "pos": "13.552 dari 14.651",
+   "pos": "13.568 dari 14.668",
    "score": "763"
   },
   {
    "name": "Token Radar R8",
-   "pos": "684 dari 29.576",
+   "pos": "686 dari 29.588",
    "score": "944.591"
   },
   {
    "name": "BTC Ledger",
-   "pos": "583 dari 3.718",
+   "pos": "586 dari 3.736",
    "score": "1.061.557.104.667"
   },
   {
    "name": "Vibration Trend",
-   "pos": "51 dari 9.604",
+   "pos": "51 dari 9.619",
    "score": "100"
   }
  ],
  "status": "News-image 20261203 SUBMITTED 06:40; Vibration golf SUBMITTED 19:21; Tiny Checkers SUBMITTED 18:08; Kitten Showdown SUBMITTED 17:09; Houseplant SUBMITTED 14:55; Gardening Game SUBMITTED 02:36; Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
- "updated_at": "2026-12-06T12:25:13+07:00",
- "updated_label": "6 Des 12:25 WIB",
+ "updated_at": "2026-12-06T12:55:32+07:00",
+ "updated_label": "6 Des 12:55 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
