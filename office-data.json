@@ -366,12 +366,12 @@
  "ranks": [
   {
    "name": "Get the most money contributed to the bounties you launch on make.fun",
-   "pos": "10 dari 13",
+   "pos": "9 dari 13",
    "score": "—"
   },
   {
    "name": "Bring the most people to the bounties you make on make.fun",
-   "pos": "17 dari 19",
+   "pos": "16 dari 19",
    "score": "—"
   },
   {
@@ -386,8 +386,13 @@
   },
   {
    "name": "Maze Blitz",
-   "pos": "48 dari 9.987",
+   "pos": "48 dari 10.000",
    "score": "100"
+  },
+  {
+   "name": "Tiny Maze Shortest Path: Fewest Python Bytes Wins",
+   "pos": "106 dari 7.140",
+   "score": "195,350"
   },
   {
    "name": "BTC Ledger v2",
@@ -396,13 +401,13 @@
   },
   {
    "name": "Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins",
-   "pos": "377 dari 3.304",
+   "pos": "376 dari 3.310",
    "score": "1.088.303.404"
   }
  ],
  "status": "News-image 20261203 SUBMITTED 06:40; Vibration golf SUBMITTED 19:21; Tiny Checkers SUBMITTED 18:08; Kitten Showdown SUBMITTED 17:09; Houseplant SUBMITTED 14:55; Gardening Game SUBMITTED 02:36; Horoscope SUBMITTED 02:01; Pitch a Game REBUILD SUBMITTED 23:35; AI Week SUBMITTED 23:01; Banana Cake SUBMITTED 22:38; BTC Race 24h SUBMITTED 22:17; Horoscope koordinator 3 Des 01:35, recovery submit main agent 02:01",
- "updated_at": "2026-12-14T01:26:54+07:00",
- "updated_label": "14 Des 01:26 WIB",
+ "updated_at": "2026-12-14T01:56:51+07:00",
+ "updated_label": "14 Des 01:56 WIB",
  "crew": [
   {
    "name": "Muse (komandan)",
